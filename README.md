@@ -1,9 +1,23 @@
-# dealgrep + Claude Advisor Skill
+# dealgrep + Claude Advisor Skill + Crew Hub
 
-This repository holds two things:
+This repository holds three things:
 
 1. **[dealgrep](#dealgrep)** — a deals website (`site/`) refreshed every hour by a research agent (`agent/`) that runs in GitHub Actions and deploys to GitHub Pages.
 2. **[Claude Advisor Skill](#claude-advisor-skill)** — an Agent Skill that makes Claude act like a blunt advisor (`skills/advisor`).
+3. **[Crew Hub](#crew-hub)** — a shared status, task, log, message and project-agent hub for a small crew, published as a Claude artifact (`crew-hub/`).
+
+---
+
+## Crew Hub
+
+A single-file Claude artifact for three people and their Claudes: who is doing what, what is blocked, tasks, a work log, handoffs, notes and links, a copyable brief, and a per-project agent that asks questions, takes text files and works from them. The whole page is `crew-hub/index.html`; shared data lives in the artifact's `db` capability.
+
+```bash
+pip install playwright && playwright install chromium   # once
+python3 crew-hub/tests/run.py crew-hub/index.html       # headless browser checks
+```
+
+Working notes, data layout, security rules and the publishing procedure are in [`crew-hub/CLAUDE.md`](crew-hub/CLAUDE.md).
 
 ---
 

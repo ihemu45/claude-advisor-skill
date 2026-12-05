@@ -4,3 +4,4 @@ __pycache__/
 .venv/
 .DS_Store
 site/data/*.tmp
+crew-hub/tests/*.png
